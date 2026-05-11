@@ -1,0 +1,11 @@
+# frozen_string_literal: true
+
+class HealthController < ApplicationController
+  def index
+    render json: {
+      status: "ok",
+      timestamp: Time.current.iso8601,
+      version: Rails.version
+    }
+  end
+end
